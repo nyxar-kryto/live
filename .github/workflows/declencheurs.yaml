@@ -1,7 +1,7 @@
 name: Declencheurs
 on:
   push:
-    branches: [main]
+    branches: [feature/style]
   pull_request:
   workflow_dispatch:
 jobs:
